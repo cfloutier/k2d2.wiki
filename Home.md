@@ -22,13 +22,16 @@ It is different for each Pilot and divided with fold out chapter.
 ![image](https://user-images.githubusercontent.com/11272483/235349216-1a1a42c3-5549-4a85-9bc2-b133e070c686.png)
 
 This choice seems a good idea at the beggining but can be a little bit confusing some time. I'll change this one day
-The full description of each settings is on each Polit documentation
+The full description of each settings is on each Pilot documentation
 
 The `Dbg Mode` shows in progress feature and debug information on each pilot. it's a `Very Verbose Mode`
 
 # Node 
 
-The Maneuver Node Execution. Here is graph of the different phases
+The Maneuver Node Execution. 
+
+Here is graph of the different phases:
+![image](https://user-images.githubusercontent.com/11272483/235349907-63ea68b9-bba7-497d-955a-70c08f946df1.png)
 
 
 
