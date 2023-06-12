@@ -7,13 +7,11 @@ The current Version (0.8.1) can
 
 ![2023-04-30 12_43_39-Kerbal Space Program 2](https://user-images.githubusercontent.com/11272483/235348895-3e3a2641-8239-4bd7-a3ef-0ba411b69f93.png)
 
-
-
 * [Node](Node.md) : Execute Maneuver Nodes 
-* [Circularize](Circularize.md) Create simple Circularize Maneuver Nodes
 * [Landing](Landing.md) : Detect if there is a collision and try to land the closer to this point
 * [Drone](Drone.md) : fly by choosing your vertical speed, very costly in fuel. but it creates a full new game play.
-* [List](Lift.md) : A simple Lift-Off and ascent profile. 
+* [Lift](Lift.md) : A simple Lift-Off and ascent profile. 
+* [Attitude](Attitude.md) : tries to maintains attitude in a chosen direction, usefull for planes
 
 # Settings. 
 
