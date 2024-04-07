@@ -1,6 +1,6 @@
 # The Maneuver Node Player. 
 
-Progress : 4/5
+Progress : **4/5**
 
 Executes the next node. It can be configured using Main game, [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan) or Maneuver Node Controller
 [Maneuver Node Controller](https://spacedock.info/mod/3270/Maneuver%20Node%20Controller)
