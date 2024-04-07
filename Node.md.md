@@ -70,12 +70,15 @@ Those settings are mainly use using debug.
 
 * **Rotate During Burn** : continue to follow the Node direction during burn. From my opinion this lead to more trouble than precision.
 
-## [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan) link
+## Flight Plan link
 
-The pilot is coupled with the Flight Plan Mode 
+The pilot is coupled with the [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan) Mod
 
+It no Node is detected and if Flight Plan is installed you could add node to circularize the orbit.
+
+This option is still in debugging phase... somtime it creates very invalids nodes and I can't figure why for the moment. use it with caution and check the node in the Map View
 
 ## What is missing - TODO and known Bugs
 
 * Running several nodes
-* I've 
+* Bug With Flight plan creation. 
