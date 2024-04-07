@@ -1,8 +1,9 @@
 # The Maneuver Node Player. 
 
+Progress : 4/5
+
 Executes the next node. It can be configured using Main game, [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan) or Maneuver Node Controller
 [Maneuver Node Controller](https://spacedock.info/mod/3270/Maneuver%20Node%20Controller)
-
 
 ![Node@0 7x](https://github.com/cfloutier/k2d2/assets/11272483/349c5f7f-29cd-4876-bee7-2e04df54b35c)
 
@@ -53,7 +54,6 @@ Burn the main Thust to reach the wanted dV
 
 ![image](https://github.com/cfloutier/k2d2/assets/11272483/115d1917-a4e1-4d54-9c74-d25e7bb25d9f)
 
-
 * **Adjusting rate** : is a ratio how to slow down throttle during this **Slow-Burn** phase
 * **Precision** : is the accepted remaining dv threshold.
 
@@ -70,4 +70,12 @@ Those settings are mainly use using debug.
 
 * **Rotate During Burn** : continue to follow the Node direction during burn. From my opinion this lead to more trouble than precision.
 
+## [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan) link
 
+The pilot is coupled with the Flight Plan Mode 
+
+
+## What is missing - TODO and known Bugs
+
+* Running several nodes
+* I've 
