@@ -72,7 +72,7 @@ After the costing a final adjust phase is done. You can be very precise There
 
 ![image](https://github.com/cfloutier/k2d2/assets/11272483/49b63d60-2e95-490a-bdda-2eb9535884eb)
 
-Pause at the end of the Lift Pilot and let you add a final Node to Circularize using **Flight Plan Mod**
+Pause at the end of the Lift Pilot and let you add a final Node to Circularize using [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan)
 
 
 
