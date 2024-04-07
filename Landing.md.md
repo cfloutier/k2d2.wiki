@@ -36,7 +36,7 @@ The **Rotating Warp** is a warp where the direction of the vessel is well aligne
 ![image](https://github.com/cfloutier/k2d2/assets/11272483/ee22657f-1f7d-4442-a742-58e0a5d41d22)
 
 * **Rotating Warp Duration** :  the duration is seconds of the rotating phase. adjust this if your vessel can be very long to rotate.
-* **Safe Warp Rotation** : The max angles before time-warp is stopeed to adjust rotation.
+* **Safe Warp Rotation** : The max angles before time-warp is stoped to adjust rotation.
 
 
 ### Brake
