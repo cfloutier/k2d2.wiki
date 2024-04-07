@@ -21,8 +21,10 @@ Use `Alt+O` ShortKey to open it or using the AppBar
 
 The Window can be dragged and the position is saved in settings file
 
-* Tabs : each tab point to a Pilot. If the pilot is active a green light bar is shown. 
-* Settings : The Settings is opened with the gear Icon. Each Pilot has it's own setting page (if needed). 
+* **Close** : Closes the window.
+* **Tabs** : Each tab point to a Pilot. If the pilot is active a green light bar is shown. 
+* **Pilot** : Shows selected Pilot controls and settings
+* **Settings **: The Settings is opened with the gear Icon. Each Pilot has it's own setting page (if needed). 
 
 The settings are saved in the Mod/foldder (`Kerbal Space Program 2\BepInEx\plugins\K2D2`) if not found on start it will be rebuild.
 
@@ -31,6 +33,3 @@ The full description of each settings is on each Pilot documentation.
 The "About" Tab is shown only when settings is on. You can reset the whole settings value there. 
 You can also reset the settings of each pilot on it's own tab.
 The `Debug Mode` adds many debug line in each pilot console window.
-
-
-
