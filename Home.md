@@ -13,22 +13,24 @@ The current Version (1.0.0) can
 
 # Main Window 
 
-![MainWindow](https://github.com/cfloutier/k2d2/assets/11272483/e270919a-646b-4e73-a133-08a872076cc5)
+The Main Window can be opened in Flight View and Map Viex Only.
 
+Use `Alt+O` ShortKey to open it or using the AppBar
 
+![MainWindow](https://github.com/cfloutier/k2d2/assets/11272483/6b2cb9e0-d5d7-42d6-b7b8-67c88f053086)
 
+The Window can be dragged and the position is saved in settings file
 
-# Settings. 
+* Tabs : each tab point to a Pilot. If the pilot is active a green light bar is shown. 
+* Settings : The Settings is opened with the gear Icon. Each Pilot has it's own setting page (if needed). 
 
-The Settings are opened using the gear Icon
-![image](https://github.com/cfloutier/k2d2/assets/11272483/2afbc6f1-59ac-42e5-919b-4c46176f5547)
-
-It is different for each Pilot and divided with fold out chapter.
-
-![image](https://github.com/cfloutier/k2d2/assets/11272483/4f2c5ee5-91ce-4804-bff3-962bd822865b)
-
-This choice seems a good idea at the beggining but can be a little bit confusing some time. I'll change this one day
+The settings are saved in the Mod/foldder (`Kerbal Space Program 2\BepInEx\plugins\K2D2`) if not found on start it will be rebuild.
 
 The full description of each settings is on each Pilot documentation.
 
-The `Dbg Mode` shows in progress feature and debug information on each pilot. it's a `Very Verbose Mode`
+The "About" Tab is shown only when settings is on. You can reset the whole settings value there. 
+You can also reset the settings of each pilot on it's own tab.
+The `Debug Mode` adds many debug line in each pilot console window.
+
+
+
