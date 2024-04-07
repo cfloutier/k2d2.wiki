@@ -13,7 +13,10 @@ The current Version (1.0.0) can
 
 # Main Window 
 
-![MainWindow](https://github.com/cfloutier/k2d2/assets/11272483/3a2b62d4-cdcd-4247-9ac8-01cfefae4beb)
+![MainWindow](https://github.com/cfloutier/k2d2/assets/11272483/e270919a-646b-4e73-a133-08a872076cc5)
+
+
+
 
 # Settings. 
 
