@@ -1,8 +1,19 @@
+# The Maneuver Node Player. 
 
-The Maneuver Node Execution. 
+Executes the next node. It can be configured using Main game, [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan) or Maneuver Node Controller
+[Maneuver Node Controller](https://spacedock.info/mod/3270/Maneuver%20Node%20Controller)
+
+
+![Node@0 7x](https://github.com/cfloutier/k2d2/assets/11272483/349c5f7f-29cd-4876-bee7-2e04df54b35c)
+
+* **The Node info** gives quick infos on the next node.
+* **Start/Stop** : Start or Stop the pilot
+* **Pause** : Pause the game when the node is executed
+* **Pilot Infos** : gives information on the current pilot Phase
 
 ## Phases
-Here is graph of the different phases:
+
+The Pilot is divided in a succession of phases.
 
 ![image](https://user-images.githubusercontent.com/11272483/235349907-63ea68b9-bba7-497d-955a-70c08f946df1.png)
 
