@@ -1,5 +1,7 @@
 # Lift 
 
+Progress : **3/5**
+
 Lift-off, Reach the chosent altitude with precision and creates the final Node to creates a prefect Orbit. 
 
 ![Lift@0 7x](https://github.com/cfloutier/k2d2/assets/11272483/ed4cab4c-042e-421c-a274-4913d4d299e0)
@@ -74,6 +76,10 @@ After the costing a final adjust phase is done. You can be very precise There
 
 Pause at the end of the Lift Pilot and let you add a final Node to Circularize using [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan)
 
+## TODO
+
+* [ ] Limit the trhust using a TWR value. 
+* [ ] compute the curve using a real propagation. It could use the wanted TWR value as Force factor, speed could be computed second after seconds and position too.  
 
 
 
