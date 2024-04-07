@@ -17,7 +17,7 @@ The Main Window can be opened in Flight View and Map Viex Only.
 
 Use `Alt+O` ShortKey to open it or using the AppBar
 
-![MainWindow](https://github.com/cfloutier/k2d2/assets/11272483/69e4f7e8-6c51-4b08-9894-e575cd96d2cb)
+![bande1@0 7x](https://github.com/cfloutier/k2d2/assets/11272483/7a04a9e5-2f61-49ac-bd60-a5f759ec0188)
 
 The Window can be dragged and the position is saved in settings file
 
