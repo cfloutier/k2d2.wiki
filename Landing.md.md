@@ -1,3 +1,7 @@
+# Safe landing Pilot
+
+Progress : **3/5**
+
 ![Landing@0 7x](https://github.com/cfloutier/k2d2/assets/11272483/ef9b59e1-d456-4205-8352-9b6ba439033f)
 
 This pilot will help to touch the planet ground without much dommages.
@@ -70,4 +74,8 @@ During this phase the speed is limited depending ont he altitude. It will then a
 * **Altitude/Speed ratio** : This is ratio used to compute speed depending on altitude. Lower value is safier as the vessel will have a lower speed anytime. Higher speed can be dangerous but cost lower fuel.
 * **Touch-Down Speed** : the wanted speed when touching the ground.  
 
+## Todo 
+
+* Draw a propagation line in the Fligh View. This will show the collision line and halp the player to adjust than landing position. 
+* Choose the landing site on the main map and create a Node deorbit node. 
 
