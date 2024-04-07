@@ -46,10 +46,8 @@ Uses Time warp to be the closer to Node start execution time.
 * **Warp Speed** : how speed depends on remaining time. The 2 value (default) is quite a good compromise to avoid missing the start
 * **Before** : a small amount of second before the next phase. very usefull for time warp to come back to x1 and for attitude to point to the good direction. Add some seconds for heavy vessels to let it have the time to turn
  
-
 ### Burn
 Burn the main Thust to reach the wanted dV
-
 
 #### Settings
 
