@@ -7,6 +7,10 @@ Executes the next node. It can be configured using Main game, [Flight Plan](http
 ![Node@0 7x](https://github.com/cfloutier/k2d2/assets/11272483/349c5f7f-29cd-4876-bee7-2e04df54b35c)
 
 * **The Node info** gives quick infos on the next node.
+
+can be hidden using settings : 
+![image](https://github.com/cfloutier/k2d2/assets/11272483/000da2b6-96ec-482d-b357-0ab667ff8791)
+
 * **Start/Stop** : Start or Stop the pilot
 * **Pause** : Pause the game when the node is executed
 * **Pilot Infos** : gives information on the current pilot Phase
@@ -16,6 +20,32 @@ Executes the next node. It can be configured using Main game, [Flight Plan](http
 The Pilot is divided in a succession of phases.
 
 ![image](https://user-images.githubusercontent.com/11272483/235349907-63ea68b9-bba7-497d-955a-70c08f946df1.png)
+
+Iddle : wait for a Node to be detected
+Ready : a Node is found, just wait for start
+
+### Turn
+ The SAS is used to point in the direction of the Node.
+
+#### Settings
+![image](https://github.com/cfloutier/k2d2/assets/11272483/1c4d3a12-07c0-4c81-9e71-91cac2080e75)
+
+* **Max Angle** : accepted angle difference before starting burn Phase. You can adjust this if your ship can't not reach the awaited precision
+* **Max Angular speed** : accepted angular speed before starting burn Phase. Use higher values to if you can't stop your vessel from moving (it won't be really precise :) )
+ 
+### Warp 
+Uses Time warp to be the closer to Node start execution time.
+
+#### Settings
+
+![image](https://github.com/cfloutier/k2d2/assets/11272483/4180fe8d-cbe5-40a8-837e-ab266ba46c47)
+
+(Settings also used in **Landing Pilot**)
+
+* **Auto Warp** : Warp can be skipped. the Burn phase start then with a wait for burn time phase, where manuam time warp is accepted
+* **Warp Speed** : how speed depends on remaining time. The 2 value (default) is quite a good compromise to avoid missing the start
+* **Before** : a small amount of second before the next phase. very usefull for time warp to come back to x1 and for attitude to point to the good direction. Add some seconds for heavy vessels to let it have the time to turn
+Burn : Burn 
 
 ## Settings
 Each phase has it's own settings
@@ -32,16 +62,10 @@ This option could be removed in future
 
 ![image](https://user-images.githubusercontent.com/11272483/235350147-fb182a9a-6501-4232-80a7-97edd26410fc.png)
 
-* **Max Angle** : accepted angle difference before starting burn Phase
-* **Max Angular speed** : accepted angular speed before starting burn Phase
+
 
 ![image](https://user-images.githubusercontent.com/11272483/235350210-fadd1504-8f3b-43c7-b84e-778f4f21e6df.png)
 
-Common settings also used in **Landing Pilot**
-
-* **Auto Warp** : Warp can be skipped. the Burn phase start then with a wait for burn time phase, where manuam time warp is accepted
-* **Warp Speed** : how speed depends on remaining time. The 2 value (default) is quite a good compromise to avoid missing the start
-* **Before** : a small amount of second before the next phase. very usefull for time warp to come back to x1 and for attitude to point to the good direction. Add some seconds for heavy vessels to let it have the time to turn
 
 ![image](https://user-images.githubusercontent.com/11272483/235350414-8952b69e-7326-4695-909b-4766c4cb05cc.png)
 
