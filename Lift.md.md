@@ -31,6 +31,55 @@ I use to change those options (not the heading) live during the lift-off. If the
 
 ## Phases
 
+![Lift Phase](https://github.com/cfloutier/k2d2/assets/11272483/cbad5d30-5d35-4587-841d-be82ff185046)
+
+### Ascent phase 
+The Ascent phase is the main phase. 
+
+The Pilot will follow the direction of the ascent profile. The thrust can be freely adjusted. 
+
+the Ap altitude is watched and at the end of the phase the burn power is adjusted to be sligly under the wanted altitude. 
+
+#### Settings
+
+![image](https://github.com/cfloutier/k2d2/assets/11272483/4571f345-f346-47fe-aaee-876a30fea484)
+
+* **Heading Correction** : adjust the direction in order to fit a perfect heading direction. 
+
+The vessel direction will try to point to the mirror direction of Speed, according the the Heading Line. 
+In this example the chosen heading is East (90°).
+![image](https://github.com/cfloutier/k2d2/assets/11272483/ba0cb572-9f08-402d-b0d6-26a9f061e71a)
+
+If the direction of speed is fine on the heading line, it won't do a correction
+
+* **Ap Alt. error** : accepted error of altitude at the end of this Phase. 
+
+It is not needed to be fully precise during this phase because the speed can be lowered by the atmosphere during the Curse Phase
+
+### Coasting phase.
+
+Time warp until the ship is out of atmosphere.
+
+This is optionnal is settings.
+
+### Fine Tuning. 
+
+After the costing a final adjust phase is done. You can be very precise There
+
+![image](https://github.com/cfloutier/k2d2/assets/11272483/07d82a1c-4279-4366-93c2-23ada94cec47)
+
+### Circularize
+
+![image](https://github.com/cfloutier/k2d2/assets/11272483/49b63d60-2e95-490a-bdda-2eb9535884eb)
+
+Pause at the end of the Lift Pilot and let you add a final Node to Circularize using **Flight Plan Mod**
+
+
+
+
+
+
+
 
 
 
