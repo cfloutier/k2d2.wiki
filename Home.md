@@ -1,16 +1,15 @@
-Welcome to the K2-D2 in progress Documentation 
+Welcome to the K2-D2 User Guide
 
-The K2-D2 is a set of pilot Tools that can more or less replace all Kerbalnaut actions on the vessel.
-It mainly plays with Throttles, SAS and time warp to compute the (almost) optimum way to rotate and burn.
+The K2-D2 is a set of pilot Tools that can replace all Kerbalnaut actions on the vessel.
+It mainly plays with Throttles, SAS and Time-Warp to compute the (almost) optimum way to rotate and burn.
 
-The current Version (0.8.1) can 
+![image](https://github.com/cfloutier/k2d2/assets/11272483/8ae3091d-59c5-4d1f-8a20-26c1051829cd)
 
-![2023-04-30 12_43_39-Kerbal Space Program 2](https://user-images.githubusercontent.com/11272483/235348895-3e3a2641-8239-4bd7-a3ef-0ba411b69f93.png)
-
+The current Version (1.0.0) can 
 * [Node](Node.md) : Execute Maneuver Nodes 
+* [Lift](Lift.md) : A simple Lift-Off pilot with custom ascent profile. 
 * [Landing](Landing.md) : Detect if there is a collision and try to land the closer to this point
-* [Drone](Drone.md) : fly by choosing your vertical speed, very costly in fuel. but it creates a full new game play.
-* [Lift](Lift.md) : A simple Lift-Off and ascent profile. 
+* [Dock](Dock.md) : fly by choosing your vertical speed, very costly in fuel. but it creates a full new game play.
 * [Attitude](Attitude.md) : tries to maintains attitude in a chosen direction, usefull for planes
 
 # Settings. 
