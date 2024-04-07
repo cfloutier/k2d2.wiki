@@ -63,7 +63,7 @@ Those settings are mainly use using debug.
 
 ![image](https://github.com/cfloutier/k2d2/assets/11272483/f2a1d1ef-3b7c-4164-8056-6025b9165e07)
 
- * **Start Burn At** : let you choose when to burn.
+* **Start Burn At** : let you choose when to burn.
   * **at T0** : at the exact time the node start (the défault and mainly the best option for hand created nods)
   * **before** : before some configurables seconds.
   * **mid-duration** : half of the duration of the burn phase. Can bo better for Lift-off circularize. 
