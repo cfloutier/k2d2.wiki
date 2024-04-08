@@ -76,10 +76,16 @@ After the costing a final adjust phase is done. You can be very precise There
 
 Pause at the end of the Lift Pilot and let you add a final Node to Circularize using [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan)
 
+Node : this can be tricky sometime, especially with very vertical curve orbit. Don't execute the Node without checking it in the map view. 
+If the node is invalid or miscomputed. Unpause de game for 2-3 seconds and retry. 
+If the node is still invalid modify it in pause mode using MNC (Maneuver.Node.Controller)
+
 ## TODO
 
 * [ ] Limit the thrust using a TWR value. 
-* [ ] compute the curve using a real propagation. It could use the wanted TWR value as Force factor, speed could be computed second after seconds and position too.  
+* [ ] compute the curve using a real propagation. It could use the wanted TWR value as Force factor, speed could be computed second after seconds and position too.
+
+
 
 
 
