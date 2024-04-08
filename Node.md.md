@@ -76,7 +76,9 @@ The pilot is coupled with the [Flight Plan](https://spacedock.info/mod/3359/Flig
 
 It no Node is detected and if Flight Plan is installed you could add node to circularize the orbit.
 
-This option is still in debugging phase... somtime it creates very invalids nodes and I can't figure why for the moment. use it with caution and check the node in the Map View
+This option is still in debugging phase... sometime it creates very invalids nodes and I can't figure why for the moment. use it with caution and check the node in the Map View. 
+
+If the node is still invalid, (unpaused) wait for a few second, pause again and add a new node again. 
 
 ## What is missing - TODO and known Bugs
 
