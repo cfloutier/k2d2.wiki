@@ -78,7 +78,7 @@ Pause at the end of the Lift Pilot and let you add a final Node to Circularize u
 
 ## TODO
 
-* [ ] Limit the trhust using a TWR value. 
+* [ ] Limit the thrust using a TWR value. 
 * [ ] compute the curve using a real propagation. It could use the wanted TWR value as Force factor, speed could be computed second after seconds and position too.  
 
 
