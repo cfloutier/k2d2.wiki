@@ -74,7 +74,7 @@ Those settings are mainly use using debug.
 
 The pilot is coupled with the [Flight Plan](https://spacedock.info/mod/3359/Flight%20Plan) Mod
 
-It no Node is detected and if Flight Plan is installed you could add node to circularize the orbit.
+If no Node is detected and if Flight Plan is installed you could add node to circularize the orbit.
 
 This option is still in debugging phase... sometime it creates very invalids nodes and I can't figure why for the moment. use it with caution and check the node in the Map View. 
 
